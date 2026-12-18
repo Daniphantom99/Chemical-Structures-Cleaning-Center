@@ -9,7 +9,7 @@ Chemical database requirements:
 
 1. A column with the compounds' chemical linear representation in SMILES format.
 
-2. The CSV file size can be up to 50 MB.
+2. The CSV file size can be up to 1.50 GB.
 
 3. A column with the molecule name or an identifier is recommended.
 
