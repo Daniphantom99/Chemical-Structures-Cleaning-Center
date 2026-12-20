@@ -14,7 +14,9 @@ Chemical database requirements:
 3. A column with the molecule name or an identifier is recommended.
 
 
-The CSCC_test used to evaluate the curation web is available on the current repository. Also the curated_CSCC and the duplicates_files are available
+Generated test for the web pipeline are available available on the current repository:
+1. CSCC_test (pre-curated, curated and duplucate files) 
+2. GSK3β dataset (pre-curated, curated and duplucate files) 
 
 
 Data privacy: 
