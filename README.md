@@ -15,3 +15,9 @@ Chemical database requirements:
 
 
 The CSCC_test used to evaluate the curation web is available on the current repository. Also the curated_CSCC and the duplicates_files are available
+
+
+Data privacy: 
+
+Uploaded files are processed for curation without intentional long-term retention by the web app. Hosting and infrastructure are provided by Hugging Face Spaces and governed by Hugging Face policies. Do not upload confidential or proprietary data; use the local script for sensitive libraries.
+
