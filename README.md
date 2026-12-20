@@ -15,8 +15,8 @@ Chemical database requirements:
 
 
 Generated test for the web pipeline are available available on the current repository:
-1. CSCC_test (pre-curated, curated and duplucate files) 
-2. GSK3β dataset (pre-curated, curated and duplucate files) 
+1. CSCC_test (pre-curated, curated and duplicate files) 
+2. GSK3β dataset (pre-curated, curated and duplicate files) 
 
 
 Data privacy: 
